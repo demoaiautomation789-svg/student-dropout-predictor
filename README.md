@@ -2,7 +2,7 @@
 
 An end-to-end machine learning web application that predicts a student's risk of dropping out based on academic performance, attendance, lifestyle, and demographic factors. Built with a focus on **explainability** — every prediction comes with a visual breakdown of which factors influenced it.
 
-🔗 **Live Demo:** _[Add your Streamlit Cloud link here after deployment]_
+🔗 **Live Demo:** _[[TRY It NOW](https://student-dropout-predictor-built-by-shahzain.streamlit.app/)]_
 
 ---
 
